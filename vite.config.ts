@@ -5,7 +5,7 @@ import tailwindcss from '@tailwindcss/vite'
 import path from 'node:path'
 
 export default defineConfig({
-  base: '/aziz-rommel-store/',
+  base: process.env.GITHUB_ACTIONS === 'true' ? '/aziz-rommel-store/' : '/',
   plugins: [
     react(),
     tailwindcss(),

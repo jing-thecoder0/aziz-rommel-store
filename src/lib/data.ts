@@ -1,5 +1,5 @@
 // Shared product / order / review data and pure helpers used by every page.
-export const A = '/assets/'
+export const A = `${import.meta.env.BASE_URL}assets/`
 
 export const CATEGORIES = ['Smartphones', 'Laptops', 'Audio', 'Tablets', 'Wearables', 'Gaming', 'Cameras'] as const
 
